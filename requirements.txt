@@ -1,0 +1,5 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+numba>=0.58        # optional: ~4x faster matched filter (pure-numpy fallback otherwise)
+trino>=0.328       # only for fetch_adsb.py (OpenSky historical database)

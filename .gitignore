@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+# data: never committed (licences, size, privacy)
+adsb/
+work/
+results/
+videostests/
+extraits/
+data/
+aerosonicdb/*
+!aerosonicdb/extract_sessions.py
+!aerosonicdb/fetch_aerosonic.bat
+*.csv.gz
+*.flac
+*.opus
+*.webm
+*.m4a
+*.wav
